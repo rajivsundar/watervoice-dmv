@@ -1,3 +1,11 @@
+Superseded by WaterWatch DMV
+
+https://www.civictechdc.org/projects/watervoice-dmv.html
+
+See the Beta version at:
+https://water-voice-dmv.lovable.app
+
+
 Vision & Problem Statement
 Paddlers, kayakers, and families in the DC Metro Area have no quick, plain-language answer to the question: “Is it safe to get in the water today?” Existing water quality data exists — spread across Arlington County, USGS, DC’s DOEE, and citizen science programs — but it is siloed, technical, and not actionable at the point of recreation.
 
